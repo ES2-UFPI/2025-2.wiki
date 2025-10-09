@@ -6,14 +6,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software
+## EQUIPE 1 - https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* EMMANUEL MOTA GUIMARAES - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* EMMANUEL MOTA GUIMARAES - 
 * JOAO GABRIEL LOPES DA PAZ - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 * LETICIA LOPES DE OLIVEIRA - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* ZACARIAS DO NASCIMENTO SERIANO JUNNIOR - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* ZACARIAS DO NASCIMENTO SERIANO JUNNIOR - [zacseriano](https://github.com/zacseriano)
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)

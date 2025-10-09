@@ -10,10 +10,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* EMMANUEL MOTA GUIMARAES - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* JOAO GABRIEL LOPES DA PAZ - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* LETICIA LOPES DE OLIVEIRA - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* ZACARIAS DO NASCIMENTO SERIANO JUNNIOR - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)

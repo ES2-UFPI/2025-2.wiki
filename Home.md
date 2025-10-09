@@ -29,7 +29,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/recicla-ai_devs-da-gama)
 #### Nome da equipe: Devs da gama
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Líder: Gabriel Lopes Bastos - [G4brielLB](https://github.com/G4brielLB)
 #### Membros:
 * Gabriel Lopes Bastos           - [G4brielLB](https://github.com/G4brielLB)
 * José Victor Vieira de Oliveira - [vickminari](https://github.com/vickminari)

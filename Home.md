@@ -37,14 +37,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 4 - (https://github.com/ES2-UFPI/Recicla-Ai-Adjetivos)
+#### Nome da equipe: Adjetivos
+#### Líder: Suzana Pereira Silva - [suzanaps](https://github.com/suzanaps)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Ana Valéria Silva Coelho - [anavaleriasc](https://github.com/anavaleriasc)
+* Débora Barros do Nascimento - [debora-dbdn](https://github.com/debora-dbdn)
+* João Victor Cruz Silva - [joaocruzs](https://github.com/joaocruzs)
+* Suzana Pereira Silva - [suzanaps](https://github.com/suzanaps)
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/ReciclAI-grupo-5)

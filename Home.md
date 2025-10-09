@@ -57,14 +57,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 6 - (https://github.com/ES2-UFPI/recicla-ai-grupo-6)
+#### Nome da equipe: Grupo 6
+#### Líder: Rafael Vaz Rocha - [rafaelvzr](https://github.com/rafaelvzr)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Alex Soares Nunes - [AlexSoaresNunes98](https://github.com/AlexSoaresNunes98)
+* Bernardo de Carvalho Cavalcante - [Bernardoc14](https://github.com/Bernardoc14)
+* Francisco Rafael Meneses Gonçalves - [rafaell-mns](https://github.com/rafaell-mns)
+* Rafael Vaz Rocha - [rafaelvzr](https://github.com/rafaelvzr)
 
 
 ## EQUIPE 7 - (https://github.com/ES2-UFPI/recicla-ai-grupo-7)

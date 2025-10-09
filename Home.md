@@ -16,7 +16,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Zacarias Do Nascimento Seriano Júnior - [zacseriano](https://github.com/zacseriano)
 
 
-## EQUIPE 2 - https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software/
+## EQUIPE 2 - (https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software)
 #### Nome da equipe: Pedreiros de Software
 #### Líder: José Bernardo Alves Fortes - [JBernardoFortes](https://github.com/JBernardoFortes)
 #### Membros:

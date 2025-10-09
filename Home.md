@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - https://github.com/[ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software](https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software)
+## EQUIPE 1 - https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:

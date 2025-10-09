@@ -79,9 +79,9 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/ReciclaAI--grupo-08)
 #### Nome da equipe: Equipe 08
-#### Líder: Geyldson Lucas Mendes - [XXX_GitHub_User_XXXXX](https://github.com/GeyldsonLucas)
+#### Líder: Geyldson Lucas Mendes - [GeyldsonLucas](https://github.com/GeyldsonLucas)
 #### Membros:
-* Maria do Rosário de Fátima Martins Ferreira - [GITHUB_USERNAME](https://github.com/astromar2187)
-* Bernardo Ribeiro - [GITHUB_USERNAME](https://github.com/bernardoribeiro13)
-* Geyldson Lucas Mendes - [GITHUB_USERNAME](hhttps://github.com/GeyldsonLucas)
+* Maria do Rosário de Fátima Martins Ferreira - [astromar2187](https://github.com/astromar2187)
+* Bernardo Ribeiro - [bernardoribeiro13](https://github.com/bernardoribeiro13)
+* Geyldson Lucas Mendes - [GeyldsonLucas](https://github.com/GeyldsonLucas)
 

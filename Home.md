@@ -16,14 +16,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Zacarias Do Nascimento Seriano Júnior - [zacseriano](https://github.com/zacseriano)
 
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 2 - https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software/
+#### Nome da equipe: Pedreiros de Software
+#### Líder: José Bernardo Alves Fortes - [JBernardoFortes](https://github.com/JBernardoFortes)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* José Bernardo Alves Fortes - [JBernardoFortes](https://github.com/JBernardoFortes)
+* Luis Felipe Ferreira de Castro - [lipedevcode](https://github.com/lipedevcode)
+* João Carlos Félix da Costa - [joaocarlos1709](https://github.com/joaocarlos1709)
 
 
 

@@ -47,14 +47,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 5 - (https://github.com/ES2-UFPI/ReciclAI-grupo-5)
+#### Nome da equipe: AADG
+#### Líder: Anthony Rios Amorim - [anthonyamrm](https://github.com/anthonyamrm)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Anthony Rios Amorim - [anthonyamrm](https://github.com/anthonyamrm)
+* Alan Nunes Veloso Nogueira - [alannunes73](https://github.com/alannunes73)
+* Douglas Cavalcante Menezes de Araujo - [douglas065](http://github.com/douglas065)
+* Guilherme Oliveira Desidério - [guidesiderio](http://github.com/guidesiderio)
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/recicla-ai-grupo-6)

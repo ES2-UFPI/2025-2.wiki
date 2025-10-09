@@ -27,14 +27,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
+## EQUIPE 3 - (https://github.com/ES2-UFPI/recicla-ai_devs-da-gama)
+#### Nome da equipe: Devs da gama
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Gabriel Lopes Bastos           - [G4brielLB](https://github.com/G4brielLB)
+* José Victor Vieira de Oliveira - [vickminari](https://github.com/vickminari)
+* Pedro Emanuel Moreira Carvalho - [PedroEmanuelMoreiraCarvalho](https://github.com/PedroEmanuelMoreiraCarvalho)
+* Thalys Yago Silva Nascimento   - [ThalysYago](https://github.com/ThalysYago)
 
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/Recicla-Ai-Adjetivos)

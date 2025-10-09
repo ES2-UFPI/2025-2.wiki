@@ -7,13 +7,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 # Times de Desenvolvimento. 
 
 ## EQUIPE 1 - https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Nome da equipe: Grupo_1
+#### Líder: João Gabriel Lopes Da Paz - [JoaoLopes42](https://github.com/JoaoLopes42)
 #### Membros:
-* EMMANUEL MOTA GUIMARAES - 
-* JOAO GABRIEL LOPES DA PAZ - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* LETICIA LOPES DE OLIVEIRA - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* ZACARIAS DO NASCIMENTO SERIANO JUNNIOR - [zacseriano](https://github.com/zacseriano)
+* Emmanuel Mota Guimarães - [EmmanuelMotaGuimaraes](https://github.com/EmmanuelMotaGuimaraes)
+* João Gabriel Lopes Da Paz - [JoaoLopes42](https://github.com/JoaoLopes42)
+* Letícia Lopes De Oliveira - [oliveiraleticialopes](https://github.com/oliveiraleticialopes)
+* Zacarias Do Nascimento Seriano Júnior - [zacseriano](https://github.com/zacseriano)
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)

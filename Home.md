@@ -67,14 +67,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 7 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 7 - (https://github.com/ES2-UFPI/recicla-ai-grupo-7)
+#### Nome da equipe: Grupo 7
+#### Líder: Luis Henrique - [luislhd22](https://github.com/luislhd22)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Antônio Enzo Ferreira do Nascimento - [EnzoFerreiraN](https://github.com/EnzoFerreiraN)
+* Luis Henrique Da Silva Monteiro - [luislhd22](https://github.com/luislhd22)
+* João Gabriel Freitas Cavalcante - [joeCavZero](https://github.com/joeCavZero)
+* Miguel Anjo Maciel Medeiros - [Anjinho01](https://github.com/Anjinho01)
 
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/ReciclaAI--grupo-08)

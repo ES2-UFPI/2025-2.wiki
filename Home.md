@@ -78,11 +78,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Nome da equipe: Equipe 08
+#### Líder: Geyldson Lucas Mendes - [XXX_GitHub_User_XXXXX](https://github.com/GeyldsonLucas)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* Maria do Rosário de Fátima Martins Ferreira - [GITHUB_USERNAME](https://github.com/astromar2187)
+* Bernardo Ribeiro - [GITHUB_USERNAME](https://github.com/bernardoribeiro13)
+* Geyldson Lucas Mendes - [GITHUB_USERNAME](hhttps://github.com/GeyldsonLucas)
 

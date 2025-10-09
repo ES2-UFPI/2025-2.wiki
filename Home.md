@@ -77,7 +77,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 8 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 8 - (https://github.com/ES2-UFPI/ReciclaAI--grupo-08)
 #### Nome da equipe: Equipe 08
 #### Líder: Geyldson Lucas Mendes - [XXX_GitHub_User_XXXXX](https://github.com/GeyldsonLucas)
 #### Membros:

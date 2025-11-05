@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 1 - https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2
 #### Nome da equipe: Grupo_1
-#### Líder: João Gabriel Lopes Da Paz - [zacseriano](https://github.com/zacseriano)
+#### Líder: - Zacarias Do Nascimento Seriano Júnior [zacseriano](https://github.com/zacseriano)
 #### Membros:
 * Emmanuel Mota Guimarães - [EmmanuelMotaGuimaraes](https://github.com/EmmanuelMotaGuimaraes)
 * João Gabriel Lopes Da Paz - [JoaoLopes42](https://github.com/JoaoLopes42)

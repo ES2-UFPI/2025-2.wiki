@@ -48,7 +48,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/ReciclAI-grupo-5)
 #### Nome da equipe: AADG
-#### Líder: Anthony Rios Amorim - [anthonyamrm](https://github.com/anthonyamrm)
+#### Líder: Guilherme Oliveira Desidério - [guidesiderio](http://github.com/guidesiderio)
 #### Membros:
 * Anthony Rios Amorim - [anthonyamrm](https://github.com/anthonyamrm)
 * Alan Nunes Veloso Nogueira - [alannunes73](https://github.com/alannunes73)
